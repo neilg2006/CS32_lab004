@@ -36,7 +36,7 @@ std::string CustomItem::composeItem() {
 		}
 	}
 	
-	ss << "Price: $" + price << "\n";
+	ss << "Price: $" << std::fixed << std::setprecision(2) << price << "\n";
 	return ss.str();
 }
 
